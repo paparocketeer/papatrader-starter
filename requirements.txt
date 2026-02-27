@@ -1,0 +1,6 @@
+flask>=3.0
+python-dotenv>=1.0
+requests>=2.31
+pandas>=2.0
+pandas-ta>=0.3.14b
+# price_loaders is a local package — include it in the repo under price_loaders/

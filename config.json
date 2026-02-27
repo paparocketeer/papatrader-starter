@@ -1,0 +1,51 @@
+{
+  "tickers": [
+    "COMEX:GC1!",
+    "NYMEX:CL1!",
+    "CAPITALCOM:USDJPY",
+    "CFI:WTI",
+    "BINANCE:BTCUSDT"
+  ],
+  "check_interval": 5,
+  "timeframe": "1H",
+  "lookback_bars": 500,
+  "strategies": {
+    "upper_strat": {
+      "enabled": true,
+      "threshold": 0.00003
+    },
+    "down_strat": {
+      "enabled": true,
+      "threshold": 0.00003
+    },
+    "ema_strat": {
+      "enabled": true,
+      "short_period": 10,
+      "long_period": 40
+    },
+    "range_strat": {
+      "enabled": false,
+      "long_period": 120
+    },
+    "rsi_strat": {
+      "enabled": false,
+      "period": 14,
+      "overbought": 70,
+      "oversold": 30
+    },
+    "bollinger_bands_strat": {
+      "enabled": false,
+      "period": 20,
+      "std_dev": 2
+    },
+    "macd_rsi_strat": {
+      "enabled": false,
+      "macd_short": 12,
+      "macd_long": 26,
+      "macd_signal": 9,
+      "rsi_period": 14,
+      "rsi_overbought": 70,
+      "rsi_oversold": 30
+    }
+  }
+}
